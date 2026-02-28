@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+75
+'Escriba un numero para saber si es positivo, negativo o neutro(igual a 0)'
+5
+1
+4
+num1
+7
+0
+1
+6
+num1>0
+7
+0
+1
+6
+num1<0
+4
+1
+21
+'Su numero es neutro'
+13
+4
+1
+23
+'Su numero es negativo'
+13
+13
+4
+1
+24
+'su  numero es positivo'
+13
+1
